@@ -1,1 +1,1 @@
-Welcome to the BANQUETES-B-B wiki!
+https://miguel-villeda-r.github.io/BANQUETES-B-B/
